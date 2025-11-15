@@ -1,0 +1,12 @@
+{
+  "name": "simple-ecommerce-demo",
+  "version": "1.0.0",
+  "description": "Demo e-commerce portal with simple validation and UI",
+  "type": "module",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
